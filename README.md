@@ -1,3 +1,3 @@
 # school_project
 
-a test readme file
+our school library is open for all students
